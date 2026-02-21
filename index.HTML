@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chisom | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h1 class="logo">Chisom.</h1>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#tools">Tools</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">&#9776;</div>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero">
+    <div class="hero-content">
+        <div class="hero-text">
+            <h2>Hello, I'm Chisom</h2>
+            <p class="tagline">
+                Mass Communication Student | Web Developer | Data Enthusiast
+            </p>
+            <p class="short-bio">
+                Blending media, storytelling, and technology to build meaningful digital experiences.
+            </p>
+            <button id="viewWorkBtn">View My Work</button>
+        </div>
+
+        <div class="hero-image">
+            <!-- Replace with your image inside assets/images -->
+            <img src="https://i.postimg.cc/P5mS8Lt8/Whats-App-Image-2026-02-21-at-2-46-44-PM.jpg" alt="Chisom Profile Picture">
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a Mass Communication student at the University of Lagos with a growing passion 
+        for web development and data analysis. My academic background in communication 
+        strengthens my storytelling, research, and analytical skills, while my technical 
+        training allows me to design and build functional digital solutions.
+    </p>
+    <p>
+        I am currently developing my front-end development skills and learning how 
+        data-driven insights can improve digital communication and user experience.
+    </p>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+    <div class="card">
+        <h3>B.Sc. Mass Communication</h3>
+        <p>University of Lagos</p>
+        <p>Currently Enrolled</p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-container">
+        <div class="skill">HTML5</div>
+        <div class="skill">CSS3</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Responsive Design</div>
+        <div class="skill">Research</div>
+        <div class="skill">Digital Communication</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="card">
+        <h3>Personal Portfolio Website</h3>
+        <p>
+            A responsive personal website built using semantic HTML5, CSS3, 
+            and JavaScript.
+        
+        </p>
+        <p><strong>Technologies Used:</strong> HTML, CSS, JavaScript</p>
+    </div>
+
+    <div class="card">
+        <h3>Basic Task Management App</h3>
+        <p>
+            A simple task management application developed during training 
+            to practice JavaScript DOM manipulation. The application allows 
+            users to add tasks, mark them as completed, and delete tasks dynamically.
+        </p>
+        <p><strong>Technologies Used:</strong> HTML, CSS, JavaScript</p>
+    </div>
+
+</section>
+
+<section id="tools">
+    <h2>Tools & Technologies</h2>
+    <div class="skills-container">
+        <div class="skill">Visual Studio Code</div>
+        <div class="skill">Git</div>
+        <div class="skill">GitHub</div>
+        <div class="skill">Netlify</div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <form id="contactForm">
+        <label for="name">Name</label>
+        <input type="text" id="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" required></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+
+    <p id="formMessage"></p>
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 Chisom. All Rights Reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
